@@ -2734,6 +2734,7 @@ ActivateVehicleSiren
 ActivationAngle
 ActivationCondition
 ActivationDistance
+ActivationDurationInMs
 ActivationFx
 ActivationModeFlags
 ActivationPrompt
@@ -16842,6 +16843,7 @@ DecayStickRampUpEaseCurveWhenLassoing
 DecayTuning
 DecelMax
 DecelerateGaitChangeTimeout
+DecelerateInToTurnTimeout
 DecelerateInputChangeTimeout
 DecelerateInputThreshold
 DeceleratePenaltiesIncreasedTimeout
@@ -18304,6 +18306,8 @@ DrawableId
 DrawableIds
 DrawableIndex
 DriftDeadzone
+DriftDeadzoneFallOffScale
+DriftFullApproachTime
 DriftHeadingSpringConstant
 DriftHeadingSpringDampingRatio
 DriftHeadingSpringRestingConstant
@@ -23751,6 +23755,7 @@ HeightAboveTargetForBike
 HeightAboveTargetForHeli
 HeightAboveTargetForJetpack
 HeightAboveTargetForTrain
+HeightActivationThreshold
 HeightApproachRate
 HeightBaseWorld
 HeightBelowCameraForGroundProbe
@@ -28238,6 +28243,18 @@ LINK_TO_NODE
 LIQUIDFX_FILE
 LLEFT
 LLEFT_INDEX
+LMambBoostMultiplier
+LMambientMultiplier
+LMcolorBlendAmount
+LMintensityBlendAmount
+LMlightDirMult
+LMlightDirToggle
+LMmathType
+LMmaxIntensity
+LMminIntensity
+LMreflectionMultiplier
+LMreflectionRoughness
+LMsunMultiplier
 LOADING
 LOADINGSCREEN_CONTEXT_INSTALL
 LOADINGSCREEN_CONTEXT_INTRO
@@ -33863,6 +33880,7 @@ MoveParameters
 MoveProbabilityStateJogMove
 MoveRateOverride
 MoveRight
+MoveSignalChangeThreshold
 MoveSpeed
 MoveSpeedThreshold
 MoveSpeeds
@@ -43923,6 +43941,7 @@ SmellingRangeWind
 SmgDamageMod
 Smoke
 SmoothRate
+SmoothTurnAcceleration
 SmoothingBlendInPhase
 SmoothingBlendOutPhase
 SmoothingSpringDampingRatio
@@ -51096,6 +51115,7 @@ WaterAboveGroundHeightTolerance
 WaterAboveGroundHeightTolerancePrompt
 WaterAboveGroundHeightTolerancePromptMPOnly
 WaterAboveGroundHeightToleranceQuick
+WaterAndMudModifiers
 WaterBobShakeRef
 WaterBorders
 WaterCannon
@@ -52067,6 +52087,7 @@ ambientDownMult
 ambientDownWrap
 ambientEntityPtFxInfos
 ambientIntensity
+ambientLightContribution
 ambientLightingQuality
 ambientMaskVolumesHighPrecision
 ambientOcclusionMultiplier
@@ -53969,6 +53990,7 @@ dataSize
 dataVersion
 dayIntensity
 dayIntensityMultiplier
+dayNightFadePackedData
 dayNightOverride
 deadEyeTargetSettings
 dealerHand
@@ -55223,6 +55245,7 @@ exhaust_6
 exhaust_7
 exhaust_8
 exhaust_9
+exitPortalAttachedEntityCreationDistance
 expName
 expVal
 expand
@@ -56035,6 +56058,8 @@ fGait
 fGaitBlendRate
 fGaitBlendRateOnline
 fGaitExertionIntensity
+fGallopBrakeDecreaseRate
+fGallopDecreaseRate
 fGapDetectionDistance
 fGapHeightTolerance
 fGatherPedsPointRadius
@@ -59020,6 +59045,9 @@ intensity_far
 interactionPointPosition
 interactionPointType
 interior
+interiorGIIntensity
+interiorGIRejectionDistanceScale
+interiorGIScale
 interiorHash
 interiorInfoName
 interiorProxyCache
